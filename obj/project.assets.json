@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ostap\\AutoPark\\AutoPark.csproj",
+      "projectUniqueName": "C:\\Users\\ostap\\AutoPark_Kurs\\AutoPark.csproj",
       "projectName": "AutoPark",
-      "projectPath": "C:\\Users\\ostap\\AutoPark\\AutoPark.csproj",
+      "projectPath": "C:\\Users\\ostap\\AutoPark_Kurs\\AutoPark.csproj",
       "packagesPath": "C:\\Users\\ostap\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ostap\\AutoPark\\obj\\",
+      "outputPath": "C:\\Users\\ostap\\AutoPark_Kurs\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ostap\\AppData\\Roaming\\NuGet\\NuGet.Config"
